@@ -42,20 +42,6 @@
       .join("");
   }
 
-  function renderSnaps() {
-    const rots = [-2.5, 1.8, -1.2, 2.2, -1.6, 1];
-    for (const group of [1, 2]) {
-      $(`#snaps-${group}`).innerHTML = projects
-        .map((p, i) => p.group !== group ? "" : `
-          <button class="snap taped reveal" type="button" data-project="${i}" style="--rot:${rots[i % rots.length]}deg">
-            ${art(p, i)}
-            <span class="snap__cap">${p.title}</span>
-            <span class="mono-label">${p.tag}</span>
-          </button>`)
-        .join("");
-    }
-  }
-
   function renderEmail() {
     for (const a of document.querySelectorAll("[data-email]")) {
       a.href = `mailto:${email}`;
@@ -119,7 +105,6 @@
   renderTools();
   renderExperience();
   renderParcels();
-  renderSnaps();
   renderEmail();
   setupLightbox();
   setupContact();

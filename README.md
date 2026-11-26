@@ -1,6 +1,6 @@
 # portfolio
 
-Sujil's personal portfolio: a single-page site in a playful neubrutalist scrapbook style (kraft cardboard, tape, stickers, receipt contents, polaroid project cards, shipping-label contact).
+Sujil's personal portfolio: a single-page site in a playful neubrutalist scrapbook style (kraft cardboard, tape, stickers, receipt contents, project parcels, shipping-label contact).
 
 ## Run
 
@@ -31,4 +31,4 @@ Almost everything lives in `js/data.js`:
 - `email`: used by the contact link and buttons
 - `tools`: the tool tiles
 - `experience`: work and education cards (from LinkedIn)
-- `projects`: `group: 1` = games & studio, `group: 2` = web & personal; `featured: 1-3` puts it on the cover
+- `projects`: the three parcels on the cover; `featured: 1-3` sets their order
