@@ -30,5 +30,5 @@ Almost everything lives in `js/data.js`:
 
 - `email`: used by the contact link and buttons
 - `tools`: the tool tiles
-- `experience`: work and education cards (currently sample entries)
+- `experience`: work and education cards (from LinkedIn)
 - `projects`: `group: 1` = games & studio, `group: 2` = web & personal; `featured: 1-3` puts it on the cover

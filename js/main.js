@@ -17,11 +17,12 @@
     $("#xp-list").innerHTML = experience
       .map((j, i) => `
         <article class="xp card lift reveal" style="--r:${i % 2 ? 1 : -1}deg">
-          <div class="xp__no">No.0${i + 1}</div>
+          <div class="xp__no">No.${String(i + 1).padStart(2, "0")}</div>
           <div class="xp__body">
             <h3>${j.role}</h3>
             <div class="mono-label">${j.org} · ${j.dates}</div>
-            <ul>${list(j.points)}</ul>
+            <div class="xp__place">${j.place}</div>
+            ${j.points.length ? `<ul>${list(j.points)}</ul>` : ""}
           </div>
         </article>`)
       .join("");

@@ -1,6 +1,7 @@
 /* Portfolio content. Edit here; no markup changes needed. */
 window.PORTFOLIO = {
-  email: "hello@svsdock.com", // sample: replace with your real address
+  email: "sujil.v.sukumaran@gmail.com",
+  linkedin: "https://www.linkedin.com/in/sujilvs/",
 
   tools: [
     { abbr: "Un", name: "Unity", bg: "#1c1c1c", fg: "#fff" },
@@ -14,16 +15,24 @@ window.PORTFOLIO = {
     { abbr: "Dk", name: "Docker", bg: "#ffd84d", fg: "#3a2416" }
   ],
 
-  // Sample entries: replace with your real history.
+  // From LinkedIn (Nov 2026). Most recent first.
   experience: [
-    { role: "Game Development Lead", org: "Your studio", dates: "2024 – Present",
-      points: ["Lead game developers across Unity and Cocos titles", "Own code review, release planning and reviews", "Run hiring, including take-home tests"] },
-    { role: "Game Developer", org: "Previous studio", dates: "2021 – 2024",
-      points: ["Gameplay, UI and WebGL builds for mobile and web", "Built an encrypted analytics SDK"] },
-    { role: "Freelance Web Developer", org: "Self-employed", dates: "2023 – Present",
-      points: ["Next.js sites for studios and local businesses", "Logos and brand marks in SVG"] },
-    { role: "B.Tech, Computer Science", org: "Your university", dates: "2017 – 2021",
-      points: ["Degree, institution and city to fill in"] }
+    { role: "Engineering Manager", org: "Confidential", dates: "Nov 2025 – Present", place: "Dubai, UAE",
+      points: ["Lead and mentor engineering teams, from coaching to career growth", "Drive delivery across teams with Product, Design and QA", "Hire, onboard and run performance reviews", "Stay hands-on in architecture reviews and improve CI/CD, quality and reliability"] },
+    { role: "Project Manager & Team Lead", org: "Confidential", dates: "Feb 2024 – Nov 2025", place: "Dubai, UAE",
+      points: ["Led the team and owned project delivery"] },
+    { role: "Senior Game Programmer", org: "Confidential", dates: "Dec 2023 – Sep 2024", place: "Dubai, UAE",
+      points: ["Senior software engineer on Unity3D and Cocos Creator games"] },
+    { role: "Senior Game Programmer", org: "AltWorld", dates: "Apr 2022 – Apr 2024", place: "Bengaluru, India",
+      points: ["Senior software engineer and Unity3D developer"] },
+    { role: "Senior Game Programmer", org: "Kwalee", dates: "Nov 2020 – Apr 2022", place: "Leamington Spa, UK",
+      points: ["Turned game ideas into quick playable prototypes", "Solved version-control issues and unblocked other developers"] },
+    { role: "Technical Team Lead", org: "Juego Studio", dates: "Aug 2017 – Nov 2020", place: "Bengaluru, India",
+      points: ["Managed 4+ projects at once with a team of 10+", "Owned planning, risk, dependencies and delivery quality", "Grew people through training, feedback and motivation"] },
+    { role: "Software Engineer → Senior SDE", org: "Juego Studio", dates: "Feb 2015 – Jul 2017", place: "Bengaluru, India",
+      points: ["Started as a Unity trainee; grew to sprint owner and code reviewer", "Built Android and iOS games, plugins and proofs of concept"] },
+    { role: "B.E. Computer Science", org: "Visvesvaraya Technological University", dates: "2010 – 2014", place: "Karnataka, India",
+      points: [] }
   ],
 
   // group: 1 = Games & studio work, 2 = Web & personal builds
