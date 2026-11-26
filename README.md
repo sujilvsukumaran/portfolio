@@ -14,9 +14,21 @@ npx serve .
 
 Static hosting (Netlify, Vercel, GitHub Pages): publish the repo root.
 
+## Structure
+
+```
+index.html        markup and static sections
+css/styles.css    tokens, shared components, sections, motion, responsive
+js/data.js        all editable content (email, tools, experience, projects)
+js/art.js         generated SVG cover art for projects
+js/main.js        rendering, lightbox, toast, scroll reveal
+```
+
 ## Editing
 
-- Tools: `tools` array in the script at the bottom of `index.html`
-- Experience: `xp` array (currently sample entries)
-- Projects: `P` array (`g: 1` = games & studio section, `g: 2` = web & personal)
-- Email: the `#mail` link and the "Send a message" button in the contact section
+Almost everything lives in `js/data.js`:
+
+- `email`: used by the contact link and buttons
+- `tools`: the tool tiles
+- `experience`: work and education cards (currently sample entries)
+- `projects`: `group: 1` = games & studio, `group: 2` = web & personal; `featured: 1-3` puts it on the cover
